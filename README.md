@@ -578,7 +578,7 @@ Almost. Both affect the outbound `User-Agent` header, but `userAgent` takes prec
 </details>
 
 <details>
-<summary><strong>Can I use request origin auth with bulk lookup?</strong></summary>
+<summary><strong>Can I use request-origin auth with bulk lookup?</strong></summary>
 No. Bulk lookup always requires `apiKey`.
 </details>
 
